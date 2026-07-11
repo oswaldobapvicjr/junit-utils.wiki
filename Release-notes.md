@@ -1,5 +1,3 @@
-# junit-utils Release Notes
-
 ## Version 1.9.0 (2025-03)
 ### New Features / Enhancements
 - **issue/0043**: New `StringMatcher.containsAllInSequence(String...)`
