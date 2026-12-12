@@ -1,3 +1,13 @@
+## Version 1.11.0 (2026-12)
+
+### New Features / Enhancements
+- **issue/0062**: New method `StringMathcher.matchesAny(String...)` by @rafaelviefe
+- **issue/0063**: Improve JUnit and documentation by @oswaldobapvicjr
+- **issue/0065**: New method `StringMathcher.matchesAll(String...)` by @skavade00
+- **issue/0067**: New method `StringMathcher.matchesNone(String...)` by @harryhawwy69
+
+---
+
 ## Version 1.10.0 (2026-07)
 
 ### New Features / Enhancements
